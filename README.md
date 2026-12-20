@@ -4,6 +4,22 @@ Desktop app that drafts email replies with an LLM. Paste the email you received,
 
 Website: https://www.cyberneura.com/app/toneweave
 
+![The email, a direction and two reply drafts in the Toneweave window](docs/images/reply-drafts.png)
+
+## What it can do
+
+**[See every feature with screenshots →](docs/features.md)**
+
+- **Say how you want to reply.** Write a direction in your own words and pick a tone preset (presets are in the config
+  file, so you can add your own).
+- **Up to three drafts.** Each with a subject line, a label for its tone and a Copy button. Every result is also saved
+  as a text file.
+- **Fixed phrases with one click.** Decorations are toggle buttons for your opening line, your signature and so on.
+- **Keigo on or off.** Respectful Japanese with an opening and a closing line, or plain language for coworkers.
+- **Pick up where you left off.** The draft is saved as you type and comes back after a restart or a crash.
+- **Any OpenAI-compatible model.** OpenAI by default, or another service or a local model on your machine.
+- **From the terminal.** `toneweave reply` reads an email from standard input or the clipboard.
+
 ## Install
 
 macOS (Apple Silicon / Intel):
