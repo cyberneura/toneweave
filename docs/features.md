@@ -3,6 +3,8 @@
 Toneweave writes reply drafts for an email you received. Paste the email, write in one line how you want to reply,
 and press ⌘↵. It never sends email: you copy the draft you like into your mail app.
 
+![Pasting an email, writing a direction, turning on two decorations and generating two reply drafts](images/demo.gif)
+
 - [Say how you want to reply in your own words](#say-how-you-want-to-reply-in-your-own-words)
 - [Get up to three drafts side by side](#get-up-to-three-drafts-side-by-side)
 - [Add your fixed phrases with one click](#add-your-fixed-phrases-with-one-click)

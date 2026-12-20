@@ -4,7 +4,7 @@ Desktop app that drafts email replies with an LLM. Paste the email you received,
 
 Website: https://www.cyberneura.com/app/toneweave
 
-![The email, a direction and two reply drafts in the Toneweave window](docs/images/reply-drafts.png)
+![Pasting an email, writing a direction, turning on two decorations and generating two reply drafts](docs/images/demo.gif)
 
 ## What it can do
 
